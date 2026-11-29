@@ -1,0 +1,540 @@
+{
+  "split": "test",
+  "n_test_images": 18,
+  "explanation_writers": {
+    "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)": 53,
+    "template (fallback)": 1
+  },
+  "classification_report": {
+    "normal": {
+      "precision": 0.5714285714285714,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6153846153846154,
+      "support": 6.0
+    },
+    "pneumonia": {
+      "precision": 0.8181818181818182,
+      "recall": 0.75,
+      "f1-score": 0.782608695652174,
+      "support": 12.0
+    },
+    "accuracy": 0.7222222222222222,
+    "macro avg": {
+      "precision": 0.6948051948051948,
+      "recall": 0.7083333333333333,
+      "f1-score": 0.6989966555183946,
+      "support": 18.0
+    },
+    "weighted avg": {
+      "precision": 0.735930735930736,
+      "recall": 0.7222222222222222,
+      "f1-score": 0.7268673355629878,
+      "support": 18.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "normal",
+      "pneumonia"
+    ],
+    "matrix": [
+      [
+        4,
+        2
+      ],
+      [
+        3,
+        9
+      ]
+    ]
+  },
+  "readability_by_audience": {
+    "clinician": {
+      "avg_flesch_reading_ease": 19.3,
+      "avg_flesch_kincaid_grade": 16.2
+    },
+    "patient": {
+      "avg_flesch_reading_ease": 53.0,
+      "avg_flesch_kincaid_grade": 10.9
+    },
+    "student": {
+      "avg_flesch_reading_ease": 19.5,
+      "avg_flesch_kincaid_grade": 16.3
+    }
+  },
+  "citation_grounding": {
+    "markers": 265,
+    "ungrounded": 0,
+    "grounded_rate": 1.0
+  },
+  "per_image": [
+    {
+      "file": "1-s2.0-S2214250920300834-gr1_lrg-d.png",
+      "true_label": "normal",
+      "pred_label": "pneumonia",
+      "confidence": 0.999,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 15.5,
+          "flesch_kincaid_grade": 15.9
+        },
+        "patient": {
+          "flesch_reading_ease": 55.2,
+          "flesch_kincaid_grade": 10.8
+        },
+        "student": {
+          "flesch_reading_ease": 20.2,
+          "flesch_kincaid_grade": 16.5
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "10.1016-slash-j.hrcr.2020.04.015-fig3-a.png",
+      "true_label": "normal",
+      "pred_label": "pneumonia",
+      "confidence": 0.995,
+      "region": "the mid zone of the left lung field (image right)",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 24.6,
+          "flesch_kincaid_grade": 15.8
+        },
+        "patient": {
+          "flesch_reading_ease": 62.9,
+          "flesch_kincaid_grade": 10.6
+        },
+        "student": {
+          "flesch_reading_ease": 29.2,
+          "flesch_kincaid_grade": 15.6
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "template (fallback)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "16745_2_1.PNG",
+      "true_label": "normal",
+      "pred_label": "normal",
+      "confidence": 0.966,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 14.9,
+          "flesch_kincaid_grade": 17.9
+        },
+        "patient": {
+          "flesch_reading_ease": 53.3,
+          "flesch_kincaid_grade": 9.7
+        },
+        "student": {
+          "flesch_reading_ease": 22.7,
+          "flesch_kincaid_grade": 16.6
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "16745_3_1.png",
+      "true_label": "normal",
+      "pred_label": "normal",
+      "confidence": 0.999,
+      "region": "the lower central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 19.4,
+          "flesch_kincaid_grade": 16.1
+        },
+        "patient": {
+          "flesch_reading_ease": 54.5,
+          "flesch_kincaid_grade": 10.2
+        },
+        "student": {
+          "flesch_reading_ease": 16.8,
+          "flesch_kincaid_grade": 16.4
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "16745_6_1.png",
+      "true_label": "normal",
+      "pred_label": "normal",
+      "confidence": 0.913,
+      "region": "the upper central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 18.9,
+          "flesch_kincaid_grade": 16.6
+        },
+        "patient": {
+          "flesch_reading_ease": 51.1,
+          "flesch_kincaid_grade": 10.7
+        },
+        "student": {
+          "flesch_reading_ease": 28.5,
+          "flesch_kincaid_grade": 15.5
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "16755_1_1.jpg",
+      "true_label": "normal",
+      "pred_label": "normal",
+      "confidence": 0.517,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 18.1,
+          "flesch_kincaid_grade": 17.1
+        },
+        "patient": {
+          "flesch_reading_ease": 60.9,
+          "flesch_kincaid_grade": 9.4
+        },
+        "student": {
+          "flesch_reading_ease": 19.2,
+          "flesch_kincaid_grade": 16.1
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "000001-1.png",
+      "true_label": "pneumonia",
+      "pred_label": "normal",
+      "confidence": 0.81,
+      "region": "the lower zone of the left lung field (image right)",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 24.3,
+          "flesch_kincaid_grade": 14.6
+        },
+        "patient": {
+          "flesch_reading_ease": 52.2,
+          "flesch_kincaid_grade": 10.7
+        },
+        "student": {
+          "flesch_reading_ease": 16.5,
+          "flesch_kincaid_grade": 18.8
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "000001-2.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.753,
+      "region": "the lower zone of the right lung field (image left)",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 22.1,
+          "flesch_kincaid_grade": 15.9
+        },
+        "patient": {
+          "flesch_reading_ease": 56.0,
+          "flesch_kincaid_grade": 11.3
+        },
+        "student": {
+          "flesch_reading_ease": 35.3,
+          "flesch_kincaid_grade": 12.7
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "000001-6.png",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.989,
+      "region": "the lower central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 16.9,
+          "flesch_kincaid_grade": 15.8
+        },
+        "patient": {
+          "flesch_reading_ease": 54.6,
+          "flesch_kincaid_grade": 10.3
+        },
+        "student": {
+          "flesch_reading_ease": -4.8,
+          "flesch_kincaid_grade": 21.2
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "000002-7.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.998,
+      "region": "the lower central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 20.2,
+          "flesch_kincaid_grade": 15.9
+        },
+        "patient": {
+          "flesch_reading_ease": 53.7,
+          "flesch_kincaid_grade": 10.9
+        },
+        "student": {
+          "flesch_reading_ease": 11.5,
+          "flesch_kincaid_grade": 17.5
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "000003-6.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "normal",
+      "confidence": 0.999,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 13.6,
+          "flesch_kincaid_grade": 17.7
+        },
+        "patient": {
+          "flesch_reading_ease": 40.6,
+          "flesch_kincaid_grade": 12.6
+        },
+        "student": {
+          "flesch_reading_ease": 19.7,
+          "flesch_kincaid_grade": 15.1
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "15d081345df9ca620ebe5e76023775_jumbo-10.jpeg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 1.0,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 12.1,
+          "flesch_kincaid_grade": 16.6
+        },
+        "patient": {
+          "flesch_reading_ease": 57.7,
+          "flesch_kincaid_grade": 10.1
+        },
+        "student": {
+          "flesch_reading_ease": 16.9,
+          "flesch_kincaid_grade": 15.5
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "56bc74129531580d3c40b1f8ae77ab_jumbo.jpeg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.516,
+      "region": "the lower central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 13.4,
+          "flesch_kincaid_grade": 17.9
+        },
+        "patient": {
+          "flesch_reading_ease": 45.0,
+          "flesch_kincaid_grade": 11.8
+        },
+        "student": {
+          "flesch_reading_ease": 20.7,
+          "flesch_kincaid_grade": 16.5
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "ba45a47c3ef5060ec39891046be7ca_jumbo.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "normal",
+      "confidence": 0.984,
+      "region": "the lower central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 19.6,
+          "flesch_kincaid_grade": 17.2
+        },
+        "patient": {
+          "flesch_reading_ease": 42.0,
+          "flesch_kincaid_grade": 12.7
+        },
+        "student": {
+          "flesch_reading_ease": 10.3,
+          "flesch_kincaid_grade": 17.8
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "bdc40f9ad2395d88c92479089f5d1b_jumbo-10.jpeg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.996,
+      "region": "the mid zone of the right lung field (image left)",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 27.5,
+          "flesch_kincaid_grade": 14.4
+        },
+        "patient": {
+          "flesch_reading_ease": 55.6,
+          "flesch_kincaid_grade": 10.7
+        },
+        "student": {
+          "flesch_reading_ease": 27.7,
+          "flesch_kincaid_grade": 15.0
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "wong-0002.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.696,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 16.1,
+          "flesch_kincaid_grade": 16.1
+        },
+        "patient": {
+          "flesch_reading_ease": 53.4,
+          "flesch_kincaid_grade": 10.9
+        },
+        "student": {
+          "flesch_reading_ease": 10.7,
+          "flesch_kincaid_grade": 17.2
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "wong-0003.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 1.0,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 22.6,
+          "flesch_kincaid_grade": 14.7
+        },
+        "patient": {
+          "flesch_reading_ease": 52.8,
+          "flesch_kincaid_grade": 11.2
+        },
+        "student": {
+          "flesch_reading_ease": 22.0,
+          "flesch_kincaid_grade": 15.4
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    },
+    {
+      "file": "wong-0004.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 1.0,
+      "region": "the lower zone of the right lung field (image left)",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 26.6,
+          "flesch_kincaid_grade": 15.8
+        },
+        "patient": {
+          "flesch_reading_ease": 52.0,
+          "flesch_kincaid_grade": 11.0
+        },
+        "student": {
+          "flesch_reading_ease": 28.6,
+          "flesch_kincaid_grade": 14.2
+        }
+      },
+      "writers": {
+        "clinician": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "patient": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)",
+        "student": "hosted_api (nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Core ML
+torch==2.14.0
+torchvision==0.29.0
+numpy==2.4.4
+pillow==12.2.0
+scikit-learn==1.8.0
+
+# API
+fastapi==0.141.1
+uvicorn[standard]==0.46.0
+python-multipart==0.0.26
+
+# RAG + LLM layer
+# sentence-transformers/transformers are optional upgrades (see README):
+# the retriever and generator both work fully offline without them
+# (TF-IDF retrieval, template-based generation) and will automatically
+# use these instead if they're installed AND a model can be downloaded.
+sentence-transformers==6.0.1
+transformers==5.17.0
+requests==2.33.1
+python-dotenv==1.2.2
+
+# Only needed if you use app/training/import_external_dataset.py to pull
+# a bigger dataset from Google Drive:
+gdown==6.4.0
+
+# Only needed to run notebooks/train_pneumonia_classifier.ipynb:
+jupyter
+matplotlib

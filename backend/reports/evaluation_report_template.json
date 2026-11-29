@@ -1,0 +1,539 @@
+{
+  "split": "test",
+  "n_test_images": 18,
+  "explanation_writers": {
+    "template (offline, no LLM API/model)": 54
+  },
+  "classification_report": {
+    "normal": {
+      "precision": 0.5714285714285714,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6153846153846154,
+      "support": 6.0
+    },
+    "pneumonia": {
+      "precision": 0.8181818181818182,
+      "recall": 0.75,
+      "f1-score": 0.782608695652174,
+      "support": 12.0
+    },
+    "accuracy": 0.7222222222222222,
+    "macro avg": {
+      "precision": 0.6948051948051948,
+      "recall": 0.7083333333333333,
+      "f1-score": 0.6989966555183946,
+      "support": 18.0
+    },
+    "weighted avg": {
+      "precision": 0.735930735930736,
+      "recall": 0.7222222222222222,
+      "f1-score": 0.7268673355629878,
+      "support": 18.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "normal",
+      "pneumonia"
+    ],
+    "matrix": [
+      [
+        4,
+        2
+      ],
+      [
+        3,
+        9
+      ]
+    ]
+  },
+  "readability_by_audience": {
+    "clinician": {
+      "avg_flesch_reading_ease": 20.8,
+      "avg_flesch_kincaid_grade": 16.2
+    },
+    "patient": {
+      "avg_flesch_reading_ease": 60.5,
+      "avg_flesch_kincaid_grade": 10.4
+    },
+    "student": {
+      "avg_flesch_reading_ease": 34.4,
+      "avg_flesch_kincaid_grade": 14.0
+    }
+  },
+  "citation_grounding": {
+    "markers": 127,
+    "ungrounded": 0,
+    "grounded_rate": 1.0
+  },
+  "per_image": [
+    {
+      "file": "1-s2.0-S2214250920300834-gr1_lrg-d.png",
+      "true_label": "normal",
+      "pred_label": "pneumonia",
+      "confidence": 0.999,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 20.3,
+          "flesch_kincaid_grade": 15.6
+        },
+        "patient": {
+          "flesch_reading_ease": 58.6,
+          "flesch_kincaid_grade": 10.9
+        },
+        "student": {
+          "flesch_reading_ease": 33.6,
+          "flesch_kincaid_grade": 14.1
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "10.1016-slash-j.hrcr.2020.04.015-fig3-a.png",
+      "true_label": "normal",
+      "pred_label": "pneumonia",
+      "confidence": 0.995,
+      "region": "the mid zone of the left lung field (image right)",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 26.1,
+          "flesch_kincaid_grade": 15.1
+        },
+        "patient": {
+          "flesch_reading_ease": 62.9,
+          "flesch_kincaid_grade": 10.6
+        },
+        "student": {
+          "flesch_reading_ease": 37.6,
+          "flesch_kincaid_grade": 13.7
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "16745_2_1.PNG",
+      "true_label": "normal",
+      "pred_label": "normal",
+      "confidence": 0.966,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 19.3,
+          "flesch_kincaid_grade": 17.3
+        },
+        "patient": {
+          "flesch_reading_ease": 62.0,
+          "flesch_kincaid_grade": 9.6
+        },
+        "student": {
+          "flesch_reading_ease": 33.6,
+          "flesch_kincaid_grade": 14.1
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "16745_3_1.png",
+      "true_label": "normal",
+      "pred_label": "normal",
+      "confidence": 0.999,
+      "region": "the lower central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 18.5,
+          "flesch_kincaid_grade": 17.4
+        },
+        "patient": {
+          "flesch_reading_ease": 60.9,
+          "flesch_kincaid_grade": 9.8
+        },
+        "student": {
+          "flesch_reading_ease": 32.9,
+          "flesch_kincaid_grade": 14.2
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "16745_6_1.png",
+      "true_label": "normal",
+      "pred_label": "normal",
+      "confidence": 0.913,
+      "region": "the upper central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 18.5,
+          "flesch_kincaid_grade": 17.4
+        },
+        "patient": {
+          "flesch_reading_ease": 60.9,
+          "flesch_kincaid_grade": 9.8
+        },
+        "student": {
+          "flesch_reading_ease": 32.9,
+          "flesch_kincaid_grade": 14.2
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "16755_1_1.jpg",
+      "true_label": "normal",
+      "pred_label": "normal",
+      "confidence": 0.517,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 19.3,
+          "flesch_kincaid_grade": 17.3
+        },
+        "patient": {
+          "flesch_reading_ease": 62.0,
+          "flesch_kincaid_grade": 9.6
+        },
+        "student": {
+          "flesch_reading_ease": 33.6,
+          "flesch_kincaid_grade": 14.1
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "000001-1.png",
+      "true_label": "pneumonia",
+      "pred_label": "normal",
+      "confidence": 0.81,
+      "region": "the lower zone of the left lung field (image right)",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 22.1,
+          "flesch_kincaid_grade": 17.3
+        },
+        "patient": {
+          "flesch_reading_ease": 64.0,
+          "flesch_kincaid_grade": 9.7
+        },
+        "student": {
+          "flesch_reading_ease": 37.0,
+          "flesch_kincaid_grade": 13.8
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "000001-2.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.753,
+      "region": "the lower zone of the right lung field (image left)",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 23.8,
+          "flesch_kincaid_grade": 15.4
+        },
+        "patient": {
+          "flesch_reading_ease": 61.1,
+          "flesch_kincaid_grade": 10.8
+        },
+        "student": {
+          "flesch_reading_ease": 37.0,
+          "flesch_kincaid_grade": 13.8
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "000001-6.png",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.989,
+      "region": "the lower central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 19.5,
+          "flesch_kincaid_grade": 15.8
+        },
+        "patient": {
+          "flesch_reading_ease": 57.7,
+          "flesch_kincaid_grade": 11.0
+        },
+        "student": {
+          "flesch_reading_ease": 32.9,
+          "flesch_kincaid_grade": 14.2
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "000002-7.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.998,
+      "region": "the lower central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 19.5,
+          "flesch_kincaid_grade": 15.8
+        },
+        "patient": {
+          "flesch_reading_ease": 57.7,
+          "flesch_kincaid_grade": 11.0
+        },
+        "student": {
+          "flesch_reading_ease": 32.9,
+          "flesch_kincaid_grade": 14.2
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "000003-6.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "normal",
+      "confidence": 0.999,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 19.3,
+          "flesch_kincaid_grade": 17.3
+        },
+        "patient": {
+          "flesch_reading_ease": 62.0,
+          "flesch_kincaid_grade": 9.6
+        },
+        "student": {
+          "flesch_reading_ease": 33.6,
+          "flesch_kincaid_grade": 14.1
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "15d081345df9ca620ebe5e76023775_jumbo-10.jpeg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 1.0,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 20.3,
+          "flesch_kincaid_grade": 15.6
+        },
+        "patient": {
+          "flesch_reading_ease": 58.6,
+          "flesch_kincaid_grade": 10.9
+        },
+        "student": {
+          "flesch_reading_ease": 33.6,
+          "flesch_kincaid_grade": 14.1
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "56bc74129531580d3c40b1f8ae77ab_jumbo.jpeg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.516,
+      "region": "the lower central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 19.5,
+          "flesch_kincaid_grade": 15.8
+        },
+        "patient": {
+          "flesch_reading_ease": 57.7,
+          "flesch_kincaid_grade": 11.0
+        },
+        "student": {
+          "flesch_reading_ease": 32.9,
+          "flesch_kincaid_grade": 14.2
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "ba45a47c3ef5060ec39891046be7ca_jumbo.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "normal",
+      "confidence": 0.984,
+      "region": "the lower central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 18.5,
+          "flesch_kincaid_grade": 17.4
+        },
+        "patient": {
+          "flesch_reading_ease": 60.9,
+          "flesch_kincaid_grade": 9.8
+        },
+        "student": {
+          "flesch_reading_ease": 32.9,
+          "flesch_kincaid_grade": 14.2
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "bdc40f9ad2395d88c92479089f5d1b_jumbo-10.jpeg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.996,
+      "region": "the mid zone of the right lung field (image left)",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 26.1,
+          "flesch_kincaid_grade": 15.1
+        },
+        "patient": {
+          "flesch_reading_ease": 63.7,
+          "flesch_kincaid_grade": 10.5
+        },
+        "student": {
+          "flesch_reading_ease": 37.6,
+          "flesch_kincaid_grade": 13.7
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "wong-0002.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 0.696,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 18.7,
+          "flesch_kincaid_grade": 15.9
+        },
+        "patient": {
+          "flesch_reading_ease": 56.8,
+          "flesch_kincaid_grade": 11.1
+        },
+        "student": {
+          "flesch_reading_ease": 33.6,
+          "flesch_kincaid_grade": 14.1
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "wong-0003.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 1.0,
+      "region": "the mid central/perihilar region",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 20.3,
+          "flesch_kincaid_grade": 15.6
+        },
+        "patient": {
+          "flesch_reading_ease": 58.6,
+          "flesch_kincaid_grade": 10.9
+        },
+        "student": {
+          "flesch_reading_ease": 33.6,
+          "flesch_kincaid_grade": 14.1
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    },
+    {
+      "file": "wong-0004.jpg",
+      "true_label": "pneumonia",
+      "pred_label": "pneumonia",
+      "confidence": 1.0,
+      "region": "the lower zone of the right lung field (image left)",
+      "readability": {
+        "clinician": {
+          "flesch_reading_ease": 25.3,
+          "flesch_kincaid_grade": 15.2
+        },
+        "patient": {
+          "flesch_reading_ease": 62.8,
+          "flesch_kincaid_grade": 10.6
+        },
+        "student": {
+          "flesch_reading_ease": 37.0,
+          "flesch_kincaid_grade": 13.8
+        }
+      },
+      "writers": {
+        "clinician": "template (offline, no LLM API/model)",
+        "patient": "template (offline, no LLM API/model)",
+        "student": "template (offline, no LLM API/model)"
+      }
+    }
+  ]
+}

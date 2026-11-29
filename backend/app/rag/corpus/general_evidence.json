@@ -1,0 +1,66 @@
+[
+  {
+    "id": "who-pneumonia-overview",
+    "title": "Pneumonia — Fact Sheet",
+    "source": "World Health Organization",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia",
+    "tags": ["pneumonia", "overview", "definition", "symptoms"],
+    "text": "Pneumonia is an infection that inflames the air sacs (alveoli) in one or both lungs. The alveoli may fill with fluid or pus, causing symptoms such as a cough with phlegm, fever, chills, and difficulty breathing. It can be caused by bacteria, viruses, or fungi, and remains one of the leading infectious causes of death worldwide, particularly in young children and older adults."
+  },
+  {
+    "id": "cdc-pneumonia-diagnosis",
+    "title": "Pneumonia — Causes, Symptoms and Diagnosis",
+    "source": "U.S. Centers for Disease Control and Prevention (CDC)",
+    "url": "https://www.cdc.gov/pneumonia/index.html",
+    "tags": ["pneumonia", "diagnosis", "symptoms", "testing"],
+    "text": "Common pneumonia symptoms include cough (often producing phlegm), fever, chills, fatigue, and shortness of breath. Diagnosis usually combines a clinical exam (listening to the lungs, checking oxygen levels) with a chest X-ray to confirm lung involvement, and sometimes blood tests or a sputum culture to identify the causative organism."
+  },
+  {
+    "id": "radiopaedia-pneumonia-radiographic-features",
+    "title": "Pneumonia — Radiographic Features",
+    "source": "Radiopaedia.org",
+    "url": "https://radiopaedia.org/articles/pneumonia",
+    "tags": ["pneumonia", "chest x-ray", "radiology", "consolidation", "air bronchogram"],
+    "text": "On a chest radiograph, pneumonia classically appears as an area of increased opacity (consolidation) within the lung parenchyma, frequently containing air bronchograms (air-filled bronchi visible against opacified, fluid-filled alveoli). Consolidation can obscure the adjacent heart border (right middle lobe) or diaphragm outline (lower lobes) depending on which part of the lung is affected — a pattern radiologists call the 'silhouette sign'."
+  },
+  {
+    "id": "radiopaedia-pneumonia-distribution",
+    "title": "Pneumonia — Distribution Patterns",
+    "source": "Radiopaedia.org",
+    "url": "https://radiopaedia.org/articles/pneumonia-summary",
+    "tags": ["pneumonia", "lobar", "bronchopneumonia", "distribution", "lung zones"],
+    "text": "Bacterial pneumonia often produces lobar consolidation confined to a single lobe, while bronchopneumonia (frequently seen with viral or atypical organisms) tends to produce patchy, multifocal opacities that can appear in the lower or perihilar zones of one or both lungs. The distribution pattern seen on imaging is one input clinicians use, alongside patient history, to narrow the likely cause."
+  },
+  {
+    "id": "ats-cap-guideline",
+    "title": "Diagnosis and Management of Community-Acquired Pneumonia — Clinical Practice Guideline",
+    "source": "American Thoracic Society (ATS) / Infectious Diseases Society of America (IDSA)",
+    "url": "https://academic.oup.com/ajrccm/article/212/1/24/8435770",
+    "tags": ["pneumonia", "guideline", "treatment", "clinical decision"],
+    "text": "Community-acquired pneumonia (CAP) is diagnosed from a combination of clinical signs and symptoms (fever, cough, tachypnea, hypoxia) together with radiographic evidence of an acute pulmonary infiltrate. The ATS/IDSA clinical practice guideline provides evidence-graded recommendations on diagnostic testing (e.g., when to obtain blood or sputum cultures) and empiric antibiotic selection based on severity and risk factors; imaging alone is not diagnostic and must be interpreted alongside the clinical picture."
+  },
+  {
+    "id": "mayo-pneumonia-risk-recovery",
+    "title": "Pneumonia — Diagnosis and Treatment",
+    "source": "Mayo Clinic",
+    "url": "https://www.mayoclinic.org/diseases-conditions/pneumonia/diagnosis-treatment/drc-20354210",
+    "tags": ["pneumonia", "treatment", "recovery", "patient education"],
+    "text": "Treatment for pneumonia depends on the type and severity: bacterial pneumonia is typically treated with antibiotics, while viral pneumonia often requires supportive care such as rest, fluids, and fever control. Most healthy adults improve within one to three weeks, though fatigue can persist longer; older adults, young children, and people with weakened immune systems or chronic conditions are at higher risk of complications and may need hospital care."
+  },
+  {
+    "id": "gradcam-method",
+    "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization",
+    "source": "Selvaraju et al., IEEE International Conference on Computer Vision (ICCV) 2017",
+    "url": "https://doi.org/10.1109/ICCV.2017.74",
+    "tags": ["explainability", "grad-cam", "method", "xai"],
+    "text": "Gradient-weighted Class Activation Mapping (Grad-CAM) produces a coarse localization map highlighting the image regions most important for a convolutional neural network's prediction, by using the gradients of the target class flowing into the final convolutional layer. It is a post-hoc, model-agnostic-within-CNNs explainability technique widely used to audit whether an image classifier is attending to clinically relevant regions rather than spurious artifacts."
+  },
+  {
+    "id": "xai-clinical-trust",
+    "title": "Explainable AI in clinical decision support — why it matters",
+    "source": "General XAI-in-healthcare literature synthesis",
+    "url": "https://radiopaedia.org/articles/pneumonia",
+    "tags": ["explainability", "trust", "clinical adoption", "limitations"],
+    "text": "A model's raw prediction and confidence score, on their own, are not enough for safe clinical use: clinicians need to see *why* a model reached a conclusion (e.g., which region of an image it relied on) to decide whether to trust, override, or further investigate a result. Explainability techniques such as Grad-CAM are also diagnostic for the model itself — if a heatmap highlights image borders, text annotations, or other non-anatomical artifacts instead of the lung fields, that is evidence the model may have learned a spurious shortcut rather than a genuine pathological signal, and its predictions should be treated with reduced confidence until retrained on cleaner or larger data."
+  }
+]
